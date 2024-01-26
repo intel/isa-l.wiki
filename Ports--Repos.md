@@ -23,6 +23,12 @@
     - jessie-backports -
       [libisal2](https://packages.debian.org/jessie-backports/libisal2),
       [libisal-dev](https://packages.debian.org/jessie-backports/libisal-dev)
+* [Fedora/EPEL](https://packages.fedoraproject.org/)
+     - Packages: [isa-l](https://packages.fedoraproject.org/pkgs/isa-l/isa-l/), [isa-l-devel](https://packages.fedoraproject.org/pkgs/isa-l/isa-l-devel/), [isa-l-tools](https://packages.fedoraproject.org/pkgs/isa-l/isa-l-tools/) 
+     - Fedora Rawhide: ISA-L 2.31.0
+     - Fedora 39/38: Stable ISA-L 2.30.0 / Testing ISA-L 2.31.0
+     - EPEL 9/8: Stable ISA-L 2.30.0 / Testing ISA-L 2.31.0
+     - EPEL 7: Stable ISA-L 2.30.0
 * FreeBSD [ports](http://www.freshports.org/devel/isa-l/)
     - To install the port: `cd /usr/ports/devel/isa-l/ && make install clean`
     - To add the package: `pkg install isa-l`
