@@ -37,8 +37,8 @@
 	- Packages [isa-l](https://formulae.brew.sh/formula/isa-l)
 * [OpenSUSE](https://software.opensuse.org/package)
      - Package: [libisal2](https://software.opensuse.org/package/libisal2)
-     - OpenSUSE 15.5 - uses ISA-L 2.30.0
-     - OpenSUSE 15.4 - uses ISA-L 2.30.0
+     - Tumbleweed - uses ISA-L 2.31.0
+     - OpenSUSE 15.6/15.5 - uses ISA-L 2.31.0
 * [Ubuntu](https://www.ubuntu.com/) [packages](http://packages.ubuntu.com)
     - To install: `sudo apt-get install libisal-dev`
     - yakkety/16.10 - uses ISA-L 2.16.0 - libisal2, libisal-dev
