@@ -14,3 +14,6 @@
   - [ISALgo](https://github.com/intel/ISALgo) This ISA-L wrapper allows Go applications
     to make use of the optimized low-level functions provided by the Intel(R) ISA-L library 
     including gzip, compression and decompression.
+* [Julia](https://julialang.org/)
+  - [isal_l_jll](https://juliahub.com/ui/Packages/General/isa_l_jll) This ISA-L wrapper allows
+    Julia applications to make sue of the optimized low-level functions provided by the ISA-L library.
