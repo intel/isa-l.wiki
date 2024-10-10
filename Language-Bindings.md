@@ -17,3 +17,6 @@
 * [Julia](https://julialang.org/)
   - [isal_l_jll](https://juliahub.com/ui/Packages/General/isa_l_jll) This ISA-L wrapper allows
     Julia applications to make use of the optimized low-level functions provided by the ISA-L library.
+* [RUST](https://www.rust-lang.org/)
+  - [isal-rs](https://github.com/milesgranger/isal-rs). This ISA-L wrapper allows RUST applications
+    to make use of the optimized low-level functions provided by the ISA-L library.
