@@ -11,7 +11,7 @@
 * [Clear Linux](https://clearlinux.org)
     - bundles: user-basic-dev, os-clr-on-clr-dev
 * [Debian](https://www.debian.org) [packages](https://www.debian.org/distrib/packages)
-    - sid/unstable - Using ISA-l 2.31 -
+    - sid/unstable - Using ISA-l 2.31.1 -
       [libisal2](https://packages.debian.org/sid/libisal2),
       [libisal-dev](https://packages.debian.org/sid/libisal-dev)
     - bookworm/stable - Using ISA-L 2.30 -
