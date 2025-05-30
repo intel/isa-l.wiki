@@ -6,7 +6,7 @@
 * [Arch](https://www.archlinux.org/) [AUR](https://aur.archlinux.org/)
     - To install follow [AUR wiki](https://wiki.archlinux.org/index.php/Arch_User_Repository#Installing_packages)
     - Packages -
-      [isa-l](https://aur.archlinux.org/packages/isa-l/),
+      [isa-l](https://aur.archlinux.org/packages/extra/x86_64/isa-l/),
       [isa-l_crypto](https://aur.archlinux.org/packages/isa-l_crypto/)
 * [Clear Linux](https://clearlinux.org)
     - bundles: user-basic-dev, os-clr-on-clr-dev
