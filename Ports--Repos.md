@@ -19,8 +19,8 @@
       [libisal-dev](https://packages.debian.org/bookworm/libisal-dev)
 * [Fedora/EPEL](https://packages.fedoraproject.org/)
      - Packages: [isa-l](https://packages.fedoraproject.org/pkgs/isa-l/isa-l/), [isa-l-devel](https://packages.fedoraproject.org/pkgs/isa-l/isa-l-devel/), [isa-l-tools](https://packages.fedoraproject.org/pkgs/isa-l/isa-l-tools/) 
-     - Fedora Rawhide: ISA-L 2.31.1
-     - Fedora 41/40: ISA-L 2.31.1
+     - Fedora Rawhide: ISA-L 2.32.0
+     - Fedora 44/43/42: ISA-L 2.31.1
      - EPEL 10/9/8: ISA-L 2.31.1
 * FreeBSD [ports](http://www.freshports.org/devel/isa-l/)
     - To install the port: `cd /usr/ports/devel/isa-l/ && make install clean`
