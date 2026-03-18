@@ -20,8 +20,8 @@
 * [Fedora/EPEL](https://packages.fedoraproject.org/)
      - Packages: [isa-l](https://packages.fedoraproject.org/pkgs/isa-l/isa-l/), [isa-l-devel](https://packages.fedoraproject.org/pkgs/isa-l/isa-l-devel/), [isa-l-tools](https://packages.fedoraproject.org/pkgs/isa-l/isa-l-tools/) 
      - Fedora Rawhide: ISA-L 2.32.0
-     - Fedora 44/43/42: ISA-L 2.31.1
-     - EPEL 10/9/8: ISA-L 2.31.1
+     - Fedora 44/43/42: ISA-L 2.32.0
+     - EPEL 10.3/10.2/10.1/9/8: ISA-L 2.32.0
 * FreeBSD [ports](http://www.freshports.org/devel/isa-l/)
     - To install the port: `cd /usr/ports/devel/isa-l/ && make install clean`
     - To add the package: `pkg install isa-l`
@@ -30,8 +30,9 @@
 	- Packages [isa-l](https://formulae.brew.sh/formula/isa-l)
 * [OpenSUSE](https://software.opensuse.org/package)
      - Package: [libisal2](https://software.opensuse.org/package/libisal2)
-     - Tumbleweed - uses ISA-L 2.31.1
-     - OpenSUSE 15.6/15.5 - uses ISA-L 2.31.1
+     - Tumbleweed - uses ISA-L 2.32.0
+     - OpenSUSE 16 - uses ISA-L 2.32.0
+     - OpenSUSE 15.5 - uses ISA-L 2.31.1
 * [Ubuntu](https://www.ubuntu.com/) [packages](http://packages.ubuntu.com)
     - To install: `sudo apt-get install libisal-dev`
     - noble/24.04 - uses ISA-L 2.31.0 -
