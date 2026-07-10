@@ -28,8 +28,8 @@
 	- Packages [isa-l](https://formulae.brew.sh/formula/isa-l)
 * [OpenSUSE](https://software.opensuse.org/package)
      - Package: [libisal2](https://software.opensuse.org/package/libisal2)
-     - Tumbleweed - uses ISA-L 2.32.0
-     - OpenSUSE 16 - uses ISA-L 2.32.0
+     - Tumbleweed - uses ISA-L 2.32.1
+     - OpenSUSE Leap 16 - uses ISA-L 2.32.1
      - OpenSUSE 15.5 - uses ISA-L 2.31.1
 * [Ubuntu](https://www.ubuntu.com/) [packages](http://packages.ubuntu.com)
     - To install: `sudo apt-get install libisal-dev`
