@@ -8,8 +8,6 @@
     - Packages -
       [isa-l](https://aur.archlinux.org/packages/extra/x86_64/isa-l/),
       [isa-l_crypto](https://aur.archlinux.org/packages/isa-l_crypto/)
-* [Clear Linux](https://clearlinux.org)
-    - bundles: user-basic-dev, os-clr-on-clr-dev
 * [Debian](https://www.debian.org) [packages](https://www.debian.org/distrib/packages)
     - sid/unstable - Using ISA-l 2.31.1 -
       [libisal2](https://packages.debian.org/sid/libisal2),
