@@ -33,15 +33,12 @@
      - OpenSUSE 15.5 - uses ISA-L 2.31.1
 * [Ubuntu](https://www.ubuntu.com/) [packages](http://packages.ubuntu.com)
     - To install: `sudo apt-get install libisal-dev`
+    - resolute/26.04 - uses ISA-L 2.31.1 -
+      [libisal2](https://packages.ubuntu.com/noble/libisal2),
+      [libisal-dev](https://packages.ubuntu.com/noble/libisal-dev)
     - noble/24.04 - uses ISA-L 2.31.0 -
       [libisal2](https://packages.ubuntu.com/noble/libisal2),
       [libisal-dev](https://packages.ubuntu.com/noble/libisal-dev)
-    - mantic/23.10 - uses ISA-L 2.30.0 -
-      [libisal2](https://packages.ubuntu.com/mantic/libisal2),
-      [libisal-dev](https://packages.ubuntu.com/mantic/libisal-dev)
-    - lunar/23.04 - uses ISA-L 2.30.0 -
-      [libisal2](https://packages.ubuntu.com/lunar/libisal2),
-      [libisal-dev](https://packages.ubuntu.com/lunar/libisal-dev)
     - jammy/22.04 - uses ISA-L 2.30.0 -
       [libisal2](https://packages.ubuntu.com/jammy/libisal2),
       [libisal-dev](https://packages.ubuntu.com/jammy/libisal-dev)
