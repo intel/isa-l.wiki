@@ -42,3 +42,8 @@
     - jammy/22.04 - uses ISA-L 2.30.0 -
       [libisal2](https://packages.ubuntu.com/jammy/libisal2),
       [libisal-dev](https://packages.ubuntu.com/jammy/libisal-dev)
+
+## Packaging Status
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/isa-l.svg)](https://repology.org/project/isa-l/versions)
+
