@@ -1,1 +1,2 @@
 - [TurboBench](https://github.com/powturbo/TurboBench) [benchmark](https://github.com/powturbo/TurboBench/blob/master/benchmark.md) data
+- [IEEE: Exploring Data Protection with ISA-L: A Study on Erasure Coding](https://ieeexplore.ieee.org/document/10939239)
